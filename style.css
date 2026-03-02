@@ -1,0 +1,216 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body{
+    background-color: #6D2323   ;
+}
+
+.select_box, .playboard, .result{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+.select_box{
+    background-color: #E5D0AC;
+    padding: 20px 25px 25px;
+    border-radius: 5px;
+    max-width: 330px;
+    width: 100%;
+    transition: all 0.3s ease;
+}
+
+.select_box.hide{
+    opacity: 0;
+    pointer-events: none;
+    transform: translate(-50%,-50%) scale(0.9);
+}
+
+.select_box header{
+    font-size: 23px;
+    font-weight: 600;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ccc;
+    color: black;
+}
+
+.select_box .title{
+    font-size: 18px;
+    font-weight: 500;
+    margin: 20px 0;
+    color: black;
+}
+
+.select_box .options{
+    display: flex;
+    width: 100%;
+}
+
+.options button{
+    width: 100%;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 8px 0;
+    border: none;
+    outline: none;
+    background: #A31D1D;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+.options button:hover{
+    transform: scale(0.9);
+}
+.options button.player1{
+    margin-right: 5px;
+}
+.options button.player1{
+    margin-left: 5px;
+}
+
+.playboard .details{
+    background: #E5D0AC;
+    padding: 5px 25px;
+    border-radius: 5px;
+}
+
+.playboard section{
+    display: flex;
+}
+
+.playboard{
+    opacity: 0;
+    pointer-events: none;
+    transform: translate(-50%,-50%) scale(0.9);
+}
+
+.playboard.show{
+    opacity: 1;
+    pointer-events: auto;
+    transition: all 0.3s ease;
+}
+
+.playboard section span{
+    display: block;
+    margin: 2px;
+    background: #E5D0AC;
+    height: 80px;
+    width: 80px;
+    border-radius: 5px;
+    font-size: 40px;
+    text-align: center;
+    line-height: 75px;
+    color: #6D2323;
+}
+
+.playboard .playarea{
+    margin-top: 20px;
+}
+
+.playboard .details .players{
+    display: flex;
+    width: 100%;
+    position: relative;
+    justify-content: space-between;
+}
+
+.playboard .details span{
+    padding: 7px 0;
+    border-radius: 5px;
+    width: 100%;
+    margin-left: 5px;
+    font-weight: 500;
+    font-size: 19px;
+    cursor: default;
+    text-align: center;
+    color: #A31D1D;
+    position: relative;
+    z-index: 5;
+}
+
+.details span:first-child{
+    color: #ccc;
+}
+
+.details .slider{
+    background: #A31D1D;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 50%;
+    position: absolute;
+    border-radius: 5px;
+    z-index: 2;
+    transition: all 0.3s ease;
+}
+
+.players.active span:first-child{
+    color: #6D2323;
+}
+
+.players.active span:nth-child(2){
+    color: white;
+}
+
+.players.active .slider{
+    left: 50%;
+}
+
+.result{
+    opacity: 0;
+    pointer-events: none;
+    transform: translate(-50%,-50%) scale(0.9);
+    background: #E5D0AC;
+    padding: 20px;
+    border-radius: 5px;
+    width: 500px;
+    /* display: none; */
+}
+
+.result.show{
+    opacity: 1;
+    pointer-events: auto;
+    transition: all 0.3s ease;
+}
+
+.result .won-text{
+    font-size: 30px;
+    font-weight: 500;
+    display: flex;
+}
+
+.result .won-text p{
+    margin-right: 8px;
+    font-weight: 600;
+}
+
+.result .btn{
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+}
+
+.result .btn button{
+    width: 40%;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 8px 0;
+    border: none;
+    outline: none;
+    background: #A31D1D;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.result .btn button:hover{
+    transform: scale(0.9);
+
+}

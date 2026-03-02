@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TIC TAC TOE</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <!-- select box -->
+    <div class="select_box" id="select_box">
+        <header>Tic Tac Toe</header>
+        <div class="content">
+            <div class="title">Select which one you want to be</div>
+            <div class="options">
+                <button class="player1" id="btnX">Player (X)</button>
+                <button class="player2" id="btnO">Player (O)</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- playboard section -->
+    <div class="playboard" id="playboard">
+        <div class="details">
+            <div class="players" id="players">
+                <span class="xturn">X's turn</span>
+                <span class="oturn">O's turn</span>
+                <div class="slider"></div>
+            </div>
+        </div>
+
+        <div class="playarea">
+            <section class="boxes">
+                <span class="box0"></span>
+                <span class="box1"></span>
+                <span class="box2"></span>
+            </section>
+            <section class="boxes">
+                <span class="box3"></span>
+                <span class="box4"></span>
+                <span class="box5"></span>
+            </section>
+            <section class="boxes">
+                <span class="box6"></span>
+                <span class="box7"></span>
+                <span class="box8"></span>
+            </section>
+        </div>        
+    </div>
+
+    <!-- result-box -->
+    <div class="result" id="result">
+        <div class="won-text">
+            Player<p id="winner">X</p> has won the game!
+        </div>
+        <div class="btn" id="btn">
+            <button>Replay</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
